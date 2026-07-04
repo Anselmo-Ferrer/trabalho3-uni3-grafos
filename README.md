@@ -1,22 +1,10 @@
-# Trabalho Prático 3 — Grupo F — UVA 10080 Gopher II
-
-**Disciplina:** Resolução de Problemas com Grafos
-**Orientador:** Prof. Me Ricardo Carubbi
+# Trabalho Prático
 
 ## Problema
 
 - **Nome:** UVA 10080 — Gopher II
 - **Link:** <https://onlinejudge.org/external/100/10080.pdf>
 - **Plataforma de submissão:** <https://onlinejudge.org/>
-- **Foco do grupo:** emparelhamento bipartido modelado como fluxo com capacidades unitárias.
-
-## Integrantes do grupo
-
-| Nome | Matrícula |
-| --- | --- |
-| Anselmo Teixeira | 2410414 |
-| João Marcelo Jucá | 2410392 |
-| Thiago Victor Ferreira | 2410413 |
 
 ## Linguagem utilizada
 
